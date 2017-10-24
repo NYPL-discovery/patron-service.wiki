@@ -9,7 +9,14 @@ Example:
 {
   "data": {
     [
-      "id": 483
+      "id": 483,
+      "updatedDate": "2016-01-07T02:32:51Z",
+      "createdDate": "2016-01-07T02:32:51Z",
+      "emails": [
+        "email@example.com"
+      ],
+      "fixedFields": [],
+      "varFields": []
     ]
   },
   "count": 1,
@@ -26,7 +33,14 @@ Example:
 ```
 {
   "data": {
-    "id": 483
+    "id": 483,
+    "updatedDate": "2016-01-07T02:32:51Z",
+    "createdDate": "2016-01-07T02:32:51Z",
+    "emails": [
+      "email@example.com"
+    ],
+    "fixedFields": [],
+    "varFields": []
   },
   "count": 1,
   "statusCode": 200,
