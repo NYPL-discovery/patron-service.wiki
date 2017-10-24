@@ -1,13 +1,11 @@
 ## Endpoints
 
 ### GET /api/v0.1/patrons
-
-**Query parameters**
 | Parameter(s) | Type    | Description |
 |--------------|:-------:|-------------|
 | id           | string  | Optional. ID of the patron provided by the ILS. |
 | barcode      | string  | Optional. Barcode number of the record provided by the ILS. |
-| email        | string  | Optional. Valid email address. |
+| email        | string  | Optional. Valid email address.
 
 Example: ```?id=123451```
 
