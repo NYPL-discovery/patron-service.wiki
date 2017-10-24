@@ -68,7 +68,6 @@ All responses should be in the following format when returned:
 ```
 ### 4XX
 
-* 400 Bad Request: usually the result of a malformed JSON request object.
 * 401 Unauthorized: indicates a missing or expired token.
 * 404 Not Found: returned for GET requests when records are not found matching criteria sent. Corresponds to NCIP Message "Unknown Item" response.
 
