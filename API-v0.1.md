@@ -2,7 +2,25 @@
 
 ### GET /api/v0.1/patrons
 
-**Patron response***
+**Patron response**
+
+Example:
+```
+{
+  "data": {
+    [
+      "id": 483
+    ]
+  },
+  "count": 1,
+  "statusCode": 200,
+  "debugInfo": {}
+}
+```
+
+### GET /api/v0.1/patrons/{id}
+
+**Patron response**
 
 Example:
 ```
@@ -10,7 +28,7 @@ Example:
   "data": {
     "id": 483
   },
-  "count": 0,
+  "count": 1,
   "statusCode": 200,
   "debugInfo": {}
 }
